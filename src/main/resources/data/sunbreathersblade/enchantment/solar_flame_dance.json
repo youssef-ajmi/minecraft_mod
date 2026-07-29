@@ -1,6 +1,6 @@
 {
   "description": {
-    "translate": "enchantment.modid.solar_flame_dance"
+    "translate": "enchantment.sunbreathersblade.solar_flame_dance.desc"
   },
   "supported_items": "#minecraft:enchantable/weapon",
   "slots": [

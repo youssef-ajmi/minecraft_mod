@@ -1,18 +1,18 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "sunbreathersblade",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Sun Breather's Blade",
+	"description": "Adds the Sun Breather's Blade — a fiery katana with a charged flame slash and the Hinokami Kagura secret technique.",
 	"authors": [
-		"Me!"
+		"yours_truly"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/yours_truly/sunbreathersblade",
+		"sources": "https://github.com/yours_truly/sunbreathersblade"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+	"icon": "assets/sunbreathersblade/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
@@ -23,15 +23,15 @@
 		]
 	},
 	"mixins": [
-		"modid.mixins.json",
+		"sunbreathersblade.mixins.json",
 		{
-			"config": "modid.client.mixins.json",
+			"config": "sunbreathersblade.client.mixins.json",
 			"environment": "client"
 		}
 	],
 	"depends": {
 		"fabricloader": ">=0.19.3",
-		"minecraft": "~26.1.2",
+		"minecraft": "~26.2",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
